@@ -1118,3 +1118,16 @@ h1,h2,h3{font-family:var(--font-display);font-weight:700;letter-spacing:-.01em;l
 @media (max-width:860px){.cf-l{width:42vw;bottom:-6vh}.cf-r{width:34vw;bottom:-6vh}}
 @media (prefers-reduced-motion:reduce){.cf{animation:none}}
 
+/* Планшеты в портрете (iPad и т.п.): предметы уходят из центральной полосы, заголовок в две строки */
+@media (min-width:861px) and (orientation:portrait){
+  .cover-title{max-width:11ch;margin-left:auto;margin-right:auto}
+  .ci-avia{left:4vw;top:6vh;width:26vw}
+  .ci-kino{right:4vw;top:8vh;width:22vw}
+  .ci-sticker{right:9vw;top:25vh;width:15vw}
+  .ci-card{left:7vw;top:auto;bottom:25vh;width:18vw}
+  .ci-receipt{left:2vw;bottom:5vh;width:28vw}
+  .ci-can{left:33vw;bottom:5vh;width:7vw}
+  .ci-mug{right:4vw;bottom:6vh;width:26vw}
+  .cf-l{width:34vw}.cf-r{width:28vw}
+}
+
