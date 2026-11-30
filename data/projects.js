@@ -403,7 +403,7 @@ window.LEYLA_PROJECTS = [
     num: '006',
     shelf: 'other',
     file: 'SONYA.HTML',
-    title: 'Sonya Eyvazova: портфолио актрисы',
+    title: 'Портфолио актрисы Sonya Eyvazova',
     tagline: 'Сайт-визитка для кастингов и агентств',
     type: 'client',
     stage: { key: 'live', label: 'Запущен' },
