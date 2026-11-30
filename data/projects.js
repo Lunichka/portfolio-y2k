@@ -487,7 +487,7 @@ window.LEYLA_PROJECTS = [
     summary: 'Сайт чтеца аудиокниг и канала @ArtNazarovBooks. Аудитория — русскоязычные слушатели 40+, поэтому главный принцип — привычность важнее трендов.',
     layout: 'editorial',
     accent: '#E7B7A6',
-    preview: { kind: 'image', src: 'assets/projects/artem-nazarov/hero.webp', alt: 'Главный экран сайта «Читает Артём Назаров»', ratio: '2048 / 1032' },
+    preview: { kind: 'image', src: 'assets/projects/artem-nazarov/hero.webp', alt: 'Главный экран сайта «Читает Артём Назаров»', ratio: '1440 / 900' },
     links: { live: 'https://artem-nazarov.framer.website/', play: '', behance: '', repo: '' },
     context: [
       '«Читает Артем Назаров» (Artem Nazarov Reads) — YouTube-проект о чтении и аудиокнигах, канал @ArtNazarovBooks. Интерфейс сайта на русском.',
@@ -529,7 +529,8 @@ window.LEYLA_PROJECTS = [
       { kind: 'image', src: 'assets/projects/artem-nazarov/episodes.webp', alt: 'Блок «Новое на канале» с выпусками', caption: 'Свежие выпуски подтягиваются сами', device: 'desktop', span: 6 },
       { kind: 'image', src: 'assets/projects/artem-nazarov/story.webp', alt: 'О проекте: чёрно-белое фото и текст', caption: 'О проекте', device: 'desktop', span: 6 },
       { kind: 'image', src: 'assets/projects/artem-nazarov/support.webp', alt: 'Блок подписки: Boosty, Telegram, Patreon, Sponsr', caption: 'Поддержать проект в один клик', device: 'desktop', span: 6 },
-      { kind: 'image', src: 'assets/projects/artem-nazarov/marquee.webp', alt: 'Бегущая строка «аудиокниги и не только»', caption: 'Бегущая строка', device: 'desktop', span: 12 },
+      { kind: 'image', src: 'assets/projects/artem-nazarov/footer.webp', alt: 'Блок «Поддержать проект» и футер', caption: 'Поддержать проект и футер', device: 'desktop', span: 8 },
+      { kind: 'image', src: 'assets/projects/artem-nazarov/mobile.webp', alt: 'Главный экран на телефоне', caption: 'Телефон', device: 'mobile', span: 4 },
     ],
     missing: [],
     todo: [],
