@@ -649,7 +649,7 @@
      --------------------------------------------------------- */
   /* false — когда scene.png переэкспортирована БЕЗ слоя «НОГИ»:
      тогда обе ноги рисуются из PSD (assets/legs/), заплатка не нужна */
-  var LEGS_IN_SCENE = true;
+  var LEGS_IN_SCENE = false;
   if (!LEGS_IN_SCENE) dom.stage.classList.add('no-baked-legs');
 
   function rnd(a, b) { return a + Math.random() * (b - a); }
